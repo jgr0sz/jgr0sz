@@ -1,1 +1,1 @@
-Novice CS student interested in systems programming and C/C++. ^_^
+Novice CS student interested in systems programming and C/C++ :D
